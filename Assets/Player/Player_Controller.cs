@@ -98,7 +98,7 @@ public class Player_Controller : MonoBehaviour
 
     private void FixedUpdate()
     {
-        rb.MovePosition(rb.position + playerModel.moveValue * (playerModel.moveSpeed * Time.fixedDeltaTime));
+        rb.linearVelocity =  playerModel.moveValue * playerModel.moveSpeed;
     }
 
     public void MovementInput(InputAction.CallbackContext obj)

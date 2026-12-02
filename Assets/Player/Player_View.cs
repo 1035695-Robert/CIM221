@@ -25,7 +25,7 @@ public class Player_View : MonoBehaviour
             model.holdObject.transform.parent = transform;
             model.holdObject.transform.position = transform.position;
             model.holdObject.SetActive(false);
-            Sfx.OnSfxAudioEvent?.Invoke("pickup");
+            Sfx.OnSfxAudioEvent?.Invoke("pickup"); 	
         }
         else if (!state && model.holdObject != null)
         {
